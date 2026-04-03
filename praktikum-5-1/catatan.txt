@@ -1,0 +1,4 @@
+Ini adalah baris pertama yang ditulis melalui tulis.php.
+Ini adalah baris tambahan yang disisipkan melalui tambah.php.
+Ini adalah baris tambahan yang disisipkan melalui tambah.php.
+Ini adalah baris tambahan yang disisipkan melalui tambah.php.

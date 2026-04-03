@@ -1,0 +1,3 @@
+Baris pertama: Praktikum PAW.
+Baris kedua: Saya suka kelapa sawit.
+Baris ketiga: Selesai.
